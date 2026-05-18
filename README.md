@@ -155,138 +155,6 @@ focus:
 
 ---
 
-# 💼 Professional Journey
-
-<details>
-<summary><b>🏢 DTI Digital — <i>Full Stack Developer Intern</i></b></summary>
-
-<br>
-
-- Enterprise web systems
-- React + TypeScript interfaces
-- .NET microservices
-- Azure Functions
-- Automated testing
-- REST APIs
-- Agile/Scrum environment
-
-### Stack
-
-`React` `TypeScript` `.NET` `Azure` `SQL` `Azure Functions`
-
-</details>
-
----
-
-<details>
-<summary><b>🏢 Foco Interação — <i>Full Stack Developer</i></b></summary>
-
-<br>
-
-- Banking API integrations
-- Automation bots with Python
-- Laravel and .NET systems
-- SQL Server & MySQL
-- React/Vue.js interfaces
-- Linux infrastructure
-
-### Stack
-
-`Laravel` `Node.js` `Python` `Vue.js` `React` `.NET` `Linode`
- 
-</details>
-
----
-
-<details>
-<summary><b>🏢 Brandt Meio Ambiente — <i>Software Engineering Intern</i></b></summary>
-
-<br>
-
-- Environmental management systems
-- PostgreSQL databases
-- Python automation
-- Internal reporting systems
-- Data organization and workflows
-
-### Stack
-
-`Python` `PostgreSQL` `SQL`
-
-</details>
-
----
-
-# 🌟 Featured Projects
-
-> ## ♻️ EcoEstrutura
->
-> **ESG-focused construction waste management platform**
->
-> ### Highlights
->
-> - Waste traceability
-> - ESG indicators
-> - Sustainability metrics
-> - Operational efficiency
->
-> ### Stack
->
-> `Laravel` `MySQL` `JavaScript`
-
----
-
-> ## 🏦 FactaAPI
->
-> **FGTS integration API for banking operations**
->
-> ### Highlights
->
-> - Automated simulations
-> - Authentication flow
-> - Balance lookup
-> - Customer operations
->
-> ### Stack
->
-> `Node.js` `Express` `Axios`
-
----
-
-> ## 🧼 Só Limpeza Backend
->
-> **Scalable e-commerce backend architecture**
->
-> ### Highlights
->
-> - JWT Authentication
-> - Idempotent checkout
-> - Unit testing
-> - Modular architecture
->
-> ### Stack
->
-> `NestJS` `Prisma` `PostgreSQL` `Docker`
-
----
-
-> ## 📚 MyRecipeBook
->
-> **Recipe management REST API platform**
->
-> ### Highlights
->
-> - JWT authentication
-> - Category organization
-> - RESTful structure
-> - Scalable architecture
->
-> ### Stack
->
-> `.NET` `C#` `EF Core` `JWT`
-
----
-
 # 📊 GitHub Analytics
 
 <div align="center">
@@ -371,12 +239,17 @@ focus:
 ---
 
 # 🌎 Languages
-
+<br>
+<div align="center">
+  
 | Language | Level |
 |---|---|
 | 🇧🇷 Portuguese | Native |
 | 🇺🇸 English | Fluent |
 | 🇪🇸 Spanish | Advanced |
+
+</div>
+<br>
 
 ---
 
