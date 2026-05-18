@@ -238,8 +238,16 @@ focus:
 
 ---
 
+# 📖 Current Readings
+
+- 📘 **Modern Software Engineering** — Marco Túlio Valente  
+- 📗 **The Pragmatic Programmer** — Andrew Hunt & David Thomas  
+- 📙 **Clean Code** — Robert C. Martin
+
+---
+
 # 🌎 Languages
-<br>
+
 <div align="center">
   
 | Language | Level |
@@ -249,7 +257,6 @@ focus:
 | 🇪🇸 Spanish | Advanced |
 
 </div>
-<br>
 
 ---
 
